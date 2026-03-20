@@ -1,0 +1,76 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Git
+.git/
+.gitignore
+
+# Docker
+Dockerfile
+docker-compose*.yml
+.dockerignore
+
+# Environment
+.env
+.env.local
+.env.production
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temp & output (rebuilt at runtime)
+tmp/
+output/
+
+# Model weights (mounted as volume or downloaded at build)
+models/
+cache/
+
+# Secrets
+serviceAccountKey.json
+firebase-credentials.json
+*.pem
+*.key
+
+# CI/CD (not needed in image)
+.github/
+
+# Tests
+tests/
+pytest.ini
+.pytest_cache/
+
+# Docs (keep DEPLOY_RUNPOD.md)
+README.md
+DEMO_GUIDE.md
+CHANGELOG.md
+LICENSE
+
+# Build artifacts
+build.sh
+docker-compose*.yml
+
+# Models downloaded at build time
+!scripts/download_models.py
